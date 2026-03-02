@@ -1,0 +1,168 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "System Admin",
+      "email": "admin@rbac.com",
+      "password": "admin@123",
+      "role": "Admin"
+    },
+    {
+      "id": 1772186808953,
+      "email": "hr@gmail.com",
+      "password": "$2b$10$9zt16OdN7.JdBklIK9i5NO99g4PvJmPfg/jlfzYcJom6CTvSjKZPi",
+      "permissions": {
+        "users": [
+          "view"
+        ],
+        "roles": [
+          "view"
+        ],
+        "employees": [
+          "view",
+          "add",
+          "edit",
+          "delete"
+        ],
+        "projects": [
+          "view"
+        ]
+      },
+      "name": "Jinesh",
+      "role": "HR"
+    }
+  ],
+  "roles": [
+    {
+      "id": 1,
+      "name": "Admin"
+    },
+    {
+      "id": 2,
+      "name": "HR"
+    },
+    {
+      "id": 3,
+      "name": "Supervisor"
+    },
+    {
+      "id": 4,
+      "name": "Manager"
+    }
+  ],
+  "roles_permissions": [
+    {
+      "id": 1,
+      "role": "Admin",
+      "permissions": {
+        "users": [
+          "view",
+          "add",
+          "edit",
+          "delete"
+        ],
+        "roles": [
+          "view",
+          "edit"
+        ],
+        "employees": [
+          "view",
+          "add",
+          "edit",
+          "delete"
+        ],
+        "projects": [
+          "view",
+          "add",
+          "edit",
+          "delete"
+        ],
+        "roles_permissions": [
+          "view",
+          "add",
+          "edit"
+        ]
+      }
+    },
+    {
+      "id": 2,
+      "role": "HR",
+      "permissions": {
+        "users": [
+          "view"
+        ],
+        "roles": [
+          "view"
+        ],
+        "employees": [
+          "view",
+          "add",
+          "edit",
+          "delete"
+        ],
+        "projects": [
+          "view"
+        ]
+      }
+    },
+    {
+      "id": 3,
+      "role": "Supervisor",
+      "permissions": {
+        "users": [],
+        "roles": [
+          "view"
+        ],
+        "employees": [
+          "view",
+          "edit"
+        ],
+        "projects": [
+          "view"
+        ]
+      }
+    },
+    {
+      "id": 4,
+      "role": "Manager",
+      "permissions": {
+        "users": [],
+        "roles": [
+          "view"
+        ],
+        "employees": [
+          "view"
+        ],
+        "projects": [
+          "view",
+          "add",
+          "edit",
+          "delete"
+        ]
+      }
+    }
+  ],
+  "employees": [
+    {
+      "id": 1,
+      "name": "Amit Sharma",
+      "email": "amit@company.com",
+      "department": "Engineering",
+      "designation": "Software engineer"
+    }
+  ],
+  "projects": [
+    {
+      "id": 1,
+      "name": "RBAC Dashboard",
+      "description": "Role-based access control system",
+      "status": "Active"
+    },
+    {
+      "id": 2,
+      "name": "zoomake the future",
+      "description": "an AI that can work on your commands",
+      "status": "Active"
+    }
+  ]
+}
